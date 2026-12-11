@@ -1,0 +1,47 @@
+[
+  {
+    "order_id": "ORD1001",
+    "customer": "Customer A",
+    "product": "Wireless Headphones",
+    "amount": 45.00,
+    "status": "Delivered",
+    "tracking_id": "TRK1001",
+    "refund_eligible": false
+  },
+  {
+    "order_id": "ORD1002",
+    "customer": "Customer B",
+    "product": "Laptop Stand",
+    "amount": 20.00,
+    "status": "Lost in Transit",
+    "tracking_id": "TRK1002",
+    "refund_eligible": true
+  },
+  {
+    "order_id": "ORD1003",
+    "customer": "Customer C",
+    "product": "Mechanical Keyboard",
+    "amount": 75.00,
+    "status": "Damaged",
+    "tracking_id": "TRK1003",
+    "refund_eligible": true
+  },
+  {
+    "order_id": "ORD1004",
+    "customer": "Customer D",
+    "product": "USB Cable",
+    "amount": 15.00,
+    "status": "Shipped",
+    "tracking_id": "TRK1004",
+    "refund_eligible": false
+  },
+  {
+    "order_id": "ORD1005",
+    "customer": "Customer E",
+    "product": "Portable Charger",
+    "amount": 40.00,
+    "status": "Lost in Transit",
+    "tracking_id": "TRK1005",
+    "refund_eligible": true
+  }
+]

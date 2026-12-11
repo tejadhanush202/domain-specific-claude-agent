@@ -1,0 +1,18 @@
+{
+  "policy_version": "1.0",
+  "simulation_only": true,
+  "currency": "USD",
+  "automatic_refund_limit": 25,
+  "maximum_agent_refund": 50,
+  "human_approval_required_above": 25,
+  "eligible_statuses": [
+    "Lost in Transit",
+    "Damaged"
+  ],
+  "ineligible_statuses": [
+    "Delivered",
+    "Shipped"
+  ],
+  "allow_partial_refunds": false,
+  "allow_duplicate_refunds": false
+}

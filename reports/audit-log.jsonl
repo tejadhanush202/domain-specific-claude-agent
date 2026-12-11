@@ -1,0 +1,28 @@
+{"timestamp": "2026-12-10T07:01:49.194368+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T07:01:49.194368+00:00", "tool": "track_shipment", "arguments": {"tracking_id": "TRK1002"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T07:01:49.199841+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1002"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T07:01:49.201850+00:00", "tool": "process_refund", "arguments": {"order_id": "ORD1002", "amount": 20.0}, "status": "APPROVED"}
+{"timestamp": "2026-12-10T07:01:49.201850+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1005"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T07:01:49.226100+00:00", "tool": "process_refund", "arguments": {"order_id": "ORD1005", "amount": 40.0}, "status": "APPROVAL_REQUIRED"}
+{"timestamp": "2026-12-10T07:01:49.227647+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1003"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T07:01:49.229660+00:00", "tool": "process_refund", "arguments": {"order_id": "ORD1003", "amount": 75.0}, "status": "DENIED"}
+{"timestamp": "2026-12-10T07:01:49.229660+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T07:01:49.229660+00:00", "tool": "process_refund", "arguments": {"order_id": "ORD1001", "amount": 45.0}, "status": "DENIED"}
+{"timestamp": "2026-12-10T07:01:49.231376+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1002"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T07:01:49.231376+00:00", "tool": "process_refund", "arguments": {"order_id": "ORD1002", "amount": 20.0}, "status": "DENIED"}
+{"timestamp": "2026-12-10T17:12:04.280725+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T17:17:38.576888+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T17:28:50.729185+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T17:28:52.390312+00:00", "tool": "track_shipment", "arguments": {"tracking_id": "TRK1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T18:21:21.209845+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T18:21:23.417736+00:00", "tool": "track_shipment", "arguments": {"tracking_id": "TRK1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T18:23:13.314072+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T18:23:15.938226+00:00", "tool": "track_shipment", "arguments": {"tracking_id": "TRK1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T18:23:42.655264+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T18:24:05.917147+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T18:24:07.333053+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T18:27:16.484856+00:00", "tool": "lookup_order", "arguments": {"order_id": "INVALID999999"}, "status": "NOT_FOUND"}
+{"timestamp": "2026-12-10T18:29:09.145218+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-10T18:29:11.344344+00:00", "tool": "track_shipment", "arguments": {"tracking_id": "TRK1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-11T19:51:01.741366+00:00", "tool": "lookup_order", "arguments": {"order_id": "ORD1001"}, "status": "SUCCESS"}
+{"timestamp": "2026-12-11T19:51:05.181148+00:00", "tool": "track_shipment", "arguments": {"tracking_id": "TRK1001"}, "status": "SUCCESS"}
